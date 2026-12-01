@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>CreatorQuest Lab</title>
+    <link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/</link>
+    <description>Independent field notes for people who make and play Roblox experiences.</description>
+    <language>en</language>
+    <item><title>Design an obby difficulty curve before you place the parts</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/design-an-obby-difficulty-curve/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/design-an-obby-difficulty-curve/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>A practical way to plan challenge, checkpoints and visual rhythm.</description></item>
+    <item><title>Keep important game decisions on the server</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/keep-server-decisions-on-the-server/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/keep-server-decisions-on-the-server/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>A plain-language guide to the client-server boundary and server validation.</description></item>
+    <item><title>Run a playtest that gives you useful notes</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/playtests-that-give-useful-notes/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/playtests-that-give-useful-notes/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>A simple session format for finding confusion and missed cues.</description></item>
+    <item><title>A publishing review before you share your experience</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/a-publishing-review-before-launch/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/a-publishing-review-before-launch/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>A final pass for settings, first-run clarity, devices and safety.</description></item>
+    <item><title>Write update notes players can actually use</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/write-update-notes-players-can-use/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/write-update-notes-players-can-use/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>Turn internal changes into release notes that answer what changed.</description></item>
+    <item><title>Pause before you follow an account-security message</title><link>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/check-a-roblox-account-security-message/</link><guid>https://creatorquest-lab.contentpheasant8.chatgpt.site/guides/check-a-roblox-account-security-message/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>A practical way to check a reward or recovery message without sharing account details.</description></item>
+  </channel>
+</rss>
